@@ -1,0 +1,123 @@
+/* Responsive media v11: approved home/tablet views and bounded product artwork. */
+.ed-hero-image > img {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: inherit;
+  object-position: inherit;
+}
+
+/* Product heroes use the same bounded composition on ultrawide screens. */
+@media (min-width: 2001px) {
+  .product-pages .products-hero-inner {
+    width: 100%;
+    max-width: 2000px;
+    margin-inline: auto;
+  }
+  .product-pages .products-hero-content {
+    padding-left: 140px;
+  }
+  .product-pages .products-hero-image {
+    -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 8%, #000 93%, transparent 100%);
+    mask-image: linear-gradient(90deg, transparent 0%, #000 8%, #000 93%, transparent 100%);
+  }
+  .product-catalog-page .products-hero-image {
+    -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 8%, #000 98%, transparent 100%);
+    mask-image: linear-gradient(90deg, transparent 0%, #000 8%, #000 98%, transparent 100%);
+  }
+  .product-catalog-page .products-hero-image img {
+    object-position: center bottom;
+  }
+  .product-pages .technology-detail-hero .products-hero-inner::before {
+    background: linear-gradient(90deg, var(--navy) 0%, rgba(6,16,31,.91) 26%, rgba(6,16,31,.63) 46%, rgba(6,16,31,.12) 68%, transparent 100%);
+  }
+}
+
+/* Keep the photo at its natural proportions and stop enlarging it at 2000px. */
+@media (min-width: 1101px) {
+  .ed-hero,
+  .ed-hero .ed-container {
+    min-height: clamp(465px, 40.213vw, 804.26px);
+  }
+  .ed-hero .ed-container {
+    width: min(1200px, calc(100% - 80px));
+  }
+  .ed-hero > .ed-hero-image,
+  .ed-hero::after {
+    left: 50%;
+    right: auto;
+    width: min(100%, 2000px);
+    transform: translateX(-50%);
+  }
+  .ed-hero > .ed-hero-image {
+    height: 100%;
+    object-fit: contain;
+    object-position: center;
+  }
+}
+
+/* The outer desktop area blends into the established navy, without a seam. */
+@media (min-width: 2001px) {
+  .ed-hero > .ed-hero-image {
+    -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 8%, #000 93%, transparent 100%);
+    mask-image: linear-gradient(90deg, transparent 0%, #000 8%, #000 93%, transparent 100%);
+  }
+  .ed-hero::after {
+    background: linear-gradient(90deg, #071528 0%, rgba(5,25,46,.84) 25%, rgba(7,28,49,.48) 40%, rgba(6,25,44,.08) 51%, transparent 62%);
+  }
+}
+
+/* A centered, dedicated camel-and-products photo for the stacked tablet hero. */
+@media (min-width: 621px) and (max-width: 1100px) {
+  .ed-hero > .ed-hero-image {
+    aspect-ratio: 1.6;
+    object-fit: cover;
+    object-position: center;
+  }
+  .product-catalog-page .products-hero-image {
+    -webkit-mask-image: linear-gradient(to bottom, #000 0, #000 calc(100% - 24px), transparent 100%);
+    mask-image: linear-gradient(to bottom, #000 0, #000 calc(100% - 24px), transparent 100%);
+  }
+  .product-catalog-page .products-hero-image img {
+    object-position: right bottom;
+    transform: scale(1.75);
+    transform-origin: right 85%;
+    -webkit-mask-image: none;
+    mask-image: none;
+  }
+}
+
+/* Extend the established centered product presentation through tablet widths. */
+@media (min-width: 621px) and (max-width: 1000px) {
+  .product-pages .technology-detail-hero .products-hero-inner {
+    min-height: 0;
+    align-items: flex-start;
+  }
+  .product-pages .technology-detail-hero .products-hero-content {
+    width: 100%;
+    max-width: 100%;
+    padding-bottom: 375px;
+  }
+  .product-pages .technology-detail-hero .products-hero-content h1 {
+    font-size: clamp(44px, 7.5vw, 62px);
+  }
+  .product-pages .technology-detail-hero .products-hero-image img {
+    transform: scale(1.23);
+    transform-origin: center top;
+  }
+  .product-pages .technology-hero-package {
+    left: 50%;
+    right: auto;
+    bottom: 22px;
+    width: 66%;
+    height: 320px;
+    transform: translateX(-50%);
+    object-fit: contain;
+    object-position: center bottom;
+  }
+  .product-pages .technology-detail-hero .products-hero-inner::before {
+    background: linear-gradient(180deg, rgba(6,16,31,.97) 0%, rgba(6,16,31,.86) 30%, rgba(6,16,31,.42) 58%, rgba(6,16,31,.04) 100%);
+  }
+}

@@ -14,7 +14,7 @@
 
   <meta property="og:title" content="Exotic Dairy — About Us" />
   <meta property="og:description" content="Science. People. Purpose." />
-  <meta property="og:image" content="https://exoticdairy.com/assets/images/share.png" />
+  
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://exoticdairy.com/about.html" />
   <meta property="og:site_name" content="Exotic Dairy" />
@@ -22,7 +22,7 @@
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Exotic Dairy — About Us" />
   <meta name="twitter:description" content="Science. People. Purpose." />
-  <meta name="twitter:image" content="https://exoticdairy.com/assets/images/share.png" />
+  
 
   <link rel="icon" type="image/png" href="favicon.png">
   <link rel="stylesheet" href="styles.css" />
@@ -447,7 +447,7 @@
           rgba(6, 16, 31, .88) 45%,
           rgba(6, 16, 31, .62) 100%
         ),
-        url("assets/images/ecosystem-footer.png") center / cover no-repeat;
+        url("assets/images/ed-hub.webp") center / cover no-repeat;
       color: var(--white);
     }
 
@@ -970,6 +970,20 @@
       }
     }
   </style>
+<link rel="stylesheet" href="corporate.css">
+<link rel="canonical" href="https://exoticdairy.com/about.html">
+<link rel="stylesheet" href="navigation.css">
+  <!-- Camel-only preview artwork; a distinct URL refreshes older share images. -->
+  <meta property="og:image" content="https://exoticdairy.com/assets/images/share.png" />
+  <meta property="og:image:secure_url" content="https://exoticdairy.com/assets/images/share.png" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Exotic Dairy camel with milk, Camel Yogurt, Camel Labneh, Camel Brined Cheese and Camel Soft Cheese in a desert landscape" />
+  <meta name="twitter:image" content="https://exoticdairy.com/assets/images/share.png" />
+  <meta name="twitter:image:alt" content="Exotic Dairy camel with milk, Camel Yogurt, Camel Labneh, Camel Brined Cheese and Camel Soft Cheese in a desert landscape" />
+  <link rel="image_src" href="https://exoticdairy.com/assets/images/share.png" />
+  <link rel="stylesheet" href="responsive-media-v11.css" />
 </head>
 
 
@@ -980,39 +994,26 @@
   ========================= -->
 
   <header class="site-header">
-    <a class="logo" href="index.html">
-      <img src="assets/images/logo.png" alt="Exotic Dairy logo" />
-      <span>EXOTIC<br>DAIRY</span>
-    </a>
-
-    <nav class="nav" id="nav" aria-label="Main navigation">
-      <a href="products.html">Products</a>
-      <a href="galumeya.html">Galumeya</a>
-      <a href="experience-hub.html">Experience Hub</a>
-      <a href="participate.html">Participate</a>
-      <a href="partnerships.html">Partnerships</a>
-      <a href="about.html">About Us</a>
-      <a href="faq.html">FAQ</a>
-    
-      <a
-        class="mobile-contact-btn modal-trigger"
-        href="#contactModal"
-        data-modal="contactModal"
-      >
-        Get in Touch
-      </a>
-    </nav>
-
-    <button class="menu-btn" id="menuBtn">☰</button>
-
-    <a
-      class="header-btn modal-trigger"
-      href="#"
-      data-modal="contactModal"
-    >
-      Get in touch
-    </a>
-  </header>
+  <a class="logo" href="index.html" aria-label="Exotic Dairy home"><img src="assets/images/logo.png" alt="Exotic Dairy logo" width="54" height="54"><span>EXOTIC<br>DAIRY</span></a>
+  <nav class="nav" id="nav" aria-label="Main navigation">
+    <div class="nav-products" data-product-navigation>
+      <div class="nav-products-trigger">
+        <a href="products.html" class="nav-products-link">Products</a>
+        <button class="nav-products-toggle" type="button" aria-label="Open product menu" aria-controls="product-submenu" aria-expanded="false"><svg viewBox="0 0 16 16" fill="none" aria-hidden="true" focusable="false"><path d="m4 6 4 4 4-4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+      </div>
+      <ul class="nav-products-menu" id="product-submenu" aria-label="Product pages" hidden>
+        <li><a href="products.html" class="nav-all-products">All products</a></li>
+        <li><a href="camel-yogurt.html">Camel Yogurt</a></li>
+        <li><a href="camel-labneh.html">Camel Labneh</a></li>
+        <li><a href="camel-brined-cheese.html">Camel Brined Cheese</a></li>
+        <li><a href="camel-soft-cheese.html">Camel Soft Cheese</a></li>
+      </ul>
+    </div><a href="experience-hub.html">Technology &amp; Hub</a><a href="partnerships.html">Partnerships</a><a href="about.html" aria-current="page">About Us</a><a href="faq.html">FAQ</a>
+    <a class="mobile-contact-btn modal-trigger" href="#contactModal" data-modal="contactModal">Get in Touch</a>
+  </nav>
+  <button class="menu-btn" id="menuBtn" type="button" aria-label="Open menu" aria-controls="nav" aria-expanded="false">☰</button>
+  <a class="header-btn modal-trigger" href="#contactModal" data-modal="contactModal">Get in touch</a>
+</header>
 
 
   <main id="top">
@@ -1045,7 +1046,7 @@
       
           <div class="about-hero-image">
             <img
-              src="assets/images/about-team.png"
+              src="assets/images/about-team.webp"
               alt="Exotic Dairy team"
             >
           </div>
@@ -1197,7 +1198,7 @@
                 >
                 <div class="team-photo">
                     <img
-                    src="assets/images/team-angel.png"
+                    src="assets/images/team-angel.webp"
                     alt="Angel Semerdzhiev"
                     >
         
@@ -1233,7 +1234,7 @@
                 >
                 <div class="team-photo">
                     <img
-                    src="assets/images/team-georgi.png"
+                    src="assets/images/team-georgi.webp"
                     alt="Georgi Gyulev"
                     >
         
@@ -1268,7 +1269,7 @@
                 >
                 <div class="team-photo">
                     <img
-                    src="assets/images/team-slav.png"
+                    src="assets/images/team-slav.webp"
                     alt="Dr. Ir. Slav Semerdzhiev"
                     >
             
@@ -1320,7 +1321,7 @@
                 >
                 <div class="team-photo">
                     <img
-                    src="assets/images/team-ivan.png"
+                    src="assets/images/team-ivan.webp"
                     alt="Ivan Semerdzhiev"
                     >
         
@@ -1391,7 +1392,7 @@
                 >
                 <div class="team-photo">
                     <img
-                    src="assets/images/team-bernard.png"
+                    src="assets/images/team-bernard.webp"
                     alt="Bernard Faye"
                     >
             
@@ -1427,7 +1428,7 @@
                 >
                 <div class="team-photo">
                     <img
-                    src="assets/images/team-gaukhar.png"
+                    src="assets/images/team-gaukhar.webp"
                     alt="Prof. Gaukhar Konuspayeva"
                     >
             
@@ -1480,7 +1481,7 @@
             >
               <div class="team-photo">
                 <img
-                  src="assets/images/team-nikolina.png"
+                  src="assets/images/team-nikolina.webp"
                   alt="Prof. Nikolina Naydenova Zheleva"
                 >
 
@@ -1515,7 +1516,7 @@
             >
               <div class="team-photo">
                 <img
-                  src="assets/images/team-plamen.png"
+                  src="assets/images/team-plamen.webp"
                   alt="Plamen Petkov"
                 >
 
@@ -1550,7 +1551,7 @@
             >
               <div class="team-photo">
                 <img
-                  src="assets/images/team-borislav.png"
+                  src="assets/images/team-borislav.webp"
                   alt="Borislav Traykov"
                 >
 
@@ -1660,146 +1661,16 @@
   ========================= -->
 
   <footer class="footer" id="contact">
-    <div class="footer-top">
-  
-      <div class="footer-main">
-        <div class="footer-brand">
-          <img
-            src="assets/images/logo.png"
-            alt="Exotic Dairy logo"
-          >
-  
-          <span>
-            EXOTIC<br>
-            DAIRY
-          </span>
-        </div>
-  
-        <p>
-          Building the future of functional bio-dairy through rare milk,
-          research, premium products and ecosystem innovation.
-        </p>
-      </div>
-  
-      <div class="footer-col">
-        <h3>Explore</h3>
-  
-        <a href="products.html">
-          Products
-        </a>
-  
-        <a href="our-solution.html">
-          Our Solution
-        </a>
-  
-        <a href="experience-hub.html">
-          Experience Hub
-        </a>
-  
-        <a href="partnerships.html">
-          Partnerships
-        </a>
-  
-        <a href="about.html">
-          About Us
-        </a>
-      </div>
-  
-      <div class="footer-col">
-        <h3>Products</h3>
-  
-        <a href="products.html">
-          All Products
-        </a>
-  
-        <a href="products.html?category=camel">
-          Camel Milk Products
-        </a>
-  
-        <a href="products.html?category=donkey">
-          Donkey Milk Products
-        </a>
-      </div>
-  
-      <div class="footer-col">
-        <h3>Participate</h3>
-  
-        <a href="experience-hub.html#crowd-participation">
-          Crowd Participation
-        </a>
-  
-        <a href="partnerships.html">
-          Founder Partnership
-        </a>
-  
-        <a
-          href="#"
-          class="modal-trigger"
-          data-modal="contactModal"
-        >
-          Get in Touch
-        </a>
-      </div>
-  
-      <div class="footer-col">
-        <h3>Resources</h3>
-  
-        <a href="faq.html">
-          FAQ
-        </a>
-  
-        <a href="privacy.html">
-          Privacy Policy
-        </a>
-  
-        <a href="terms.html">
-          Terms of Use
-        </a>
-  
-        <a href="disclaimer.html">
-          Disclaimer
-        </a>
-      </div>
-  
-      <div class="footer-col">
-        <h3>Contact</h3>
-  
-        <p>
-          Plovdiv, Bulgaria
-        </p>
-  
-        <a href="mailto:office@exoticdairy.com">
-          office@exoticdairy.com
-        </a>
-  
-        <a href="mailto:partners@exoticdairy.com">
-          partners@exoticdairy.com
-        </a>
-  
-        <a href="tel:+359896733048">
-          +359 896 733 048
-        </a>
-      </div>
-  
-    </div>
-  
-    <div class="footer-bottom">
-      <p>
-        © 2026 Exotic Dairy. All Rights Reserved.
-      </p>
-  
-      <p>
-        Website designed and developed by
-        <a
-          href="https://geodynamicsonline.com"
-          target="_blank"
-          rel="noopener"
-        >
-          Geo Dynamics Ltd.
-        </a>
-      </p>
-    </div>
-  </footer>
+  <div class="footer-top">
+    <div class="footer-main"><div class="footer-brand"><img src="assets/images/logo.png" alt="Exotic Dairy logo" width="54" height="54" loading="eager"><span>EXOTIC<br>DAIRY</span></div><p>Connecting camel milk science, processing know-how and partnerships for international growth.</p></div>
+    <div class="footer-col"><h3>Explore</h3><a href="products.html">Products</a><a href="experience-hub.html">Technology &amp; Hub</a><a href="about.html">About Us</a></div>
+    <div class="footer-col"><h3>Technologies</h3><a href="camel-yogurt.html">Camel Yogurt</a><a href="camel-labneh.html">Camel Labneh</a><a href="camel-brined-cheese.html">Brined Cheese</a><a href="camel-soft-cheese.html">Soft Cheese</a></div>
+    <div class="footer-col"><h3>Get Involved</h3><a href="partnerships.html">Partnerships</a><a href="partnerships.html#founder-program">Founder Programs</a><a class="modal-trigger" href="#contactModal" data-modal="contactModal" data-interest="Research">Research Collaboration</a></div>
+    <div class="footer-col"><h3>Resources</h3><a href="faq.html">FAQ</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Use</a><a href="disclaimer.html">Disclaimer</a></div>
+    <div class="footer-col"><h3>Contact</h3><p>Plovdiv, Bulgaria</p><a href="mailto:office@exoticdairy.com">office@exoticdairy.com</a><a href="mailto:partners@exoticdairy.com">partners@exoticdairy.com</a><a href="tel:+359896733048">+359 896 733 048</a><a class="modal-trigger" href="#contactModal" data-modal="contactModal">Get in Touch</a></div>
+  </div>
+  <div class="footer-bottom"><p>© 2026 Exotic Dairy. All Rights Reserved.</p><p>Website designed and developed by <a href="https://geodynamicsonline.com" target="_blank" rel="noopener">Geo Dynamics Ltd.</a></p></div>
+</footer>
 
 
   <!-- =========================================================
@@ -1823,7 +1694,7 @@
         <div class="profile-modal-visual">
           <div class="profile-modal-photo">
             <img
-              src="assets/images/team-angel.png"
+              src="assets/images/team-angel.webp"
               alt="Angel Semerdzhiev"
             >
           </div>
@@ -1907,7 +1778,7 @@
         <div class="profile-modal-visual">
           <div class="profile-modal-photo">
             <img
-              src="assets/images/team-georgi.png"
+              src="assets/images/team-georgi.webp"
               alt="Georgi Gyulev"
             >
           </div>
@@ -1990,7 +1861,7 @@
         <div class="profile-modal-visual">
           <div class="profile-modal-photo">
             <img
-              src="assets/images/team-slav.png"
+              src="assets/images/team-slav.webp"
               alt="Dr. Ir. Slav Semerdzhiev"
             >
           </div>
@@ -2020,7 +1891,7 @@
           <p>
             Slav contributes to Exotic Dairy through his expertise
             in human nutrition and the nutritional evaluation and
-            application of camel- and donkey-milk products.
+            application of camel-milk products.
           </p>
   
           <p>
@@ -2076,7 +1947,7 @@
         <div class="profile-modal-visual">
           <div class="profile-modal-photo">
             <img
-              src="assets/images/team-ivan.png"
+              src="assets/images/team-ivan.webp"
               alt="Ivan Semerdzhiev"
             >
           </div>
@@ -2192,7 +2063,7 @@
                 Lyudmil focuses on the biological and technological foundation
                 of the Exotic Dairy livestock ecosystem — healthy animals,
                 responsible breeding, appropriate nutrition and the sustainable
-                development of camel and donkey populations.
+                development of camel populations.
             </p>
     
             <p>
@@ -2250,7 +2121,7 @@
         <div class="profile-modal-visual">
           <div class="profile-modal-photo">
             <img
-              src="assets/images/team-bernard.png"
+              src="assets/images/team-bernard.webp"
               alt="Bernard Faye"
             >
           </div>
@@ -2348,7 +2219,7 @@
         <div class="profile-modal-visual">
           <div class="profile-modal-photo">
             <img
-              src="assets/images/team-gaukhar.png"
+              src="assets/images/team-gaukhar.webp"
               alt="Prof. Gaukhar Konuspayeva"
             >
           </div>
@@ -2434,7 +2305,7 @@
         <div class="profile-modal-visual">
           <div class="profile-modal-photo">
             <img
-              src="assets/images/team-nikolina.png"
+              src="assets/images/team-nikolina.webp"
               alt="Prof. Nikolina Naydenova Zheleva"
             >
           </div>
@@ -2517,7 +2388,7 @@
         <div class="profile-modal-visual">
           <div class="profile-modal-photo">
             <img
-              src="assets/images/team-plamen.png"
+              src="assets/images/team-plamen.webp"
               alt="Plamen Petkov"
             >
           </div>
@@ -2600,7 +2471,7 @@
         <div class="profile-modal-visual">
           <div class="profile-modal-photo">
             <img
-              src="assets/images/team-borislav.png"
+              src="assets/images/team-borislav.webp"
               alt="Borislav Traykov"
             >
           </div>
@@ -2670,25 +2541,17 @@
     <div class="modal-backdrop modal-close"></div>
 
     <div class="modal-panel contact-panel">
-      <button
-        class="modal-x modal-close"
-        type="button"
-        aria-label="Close"
-      >
-        ×
-      </button>
+      <button class="modal-x modal-close">×</button>
 
-      <p class="eyebrow">
-        Contact
-      </p>
+      <p class="eyebrow">Contact</p>
 
       <h2>
         Let's Build the Future Together
       </h2>
 
       <p class="modal-intro">
-        Connect with the Exotic Dairy team to discuss products,
-        research, partnerships and future opportunities.
+        Connect with the Exotic Dairy team to discuss the Experience Hub,
+        future participation opportunities, research and partnerships.
       </p>
 
       <form
@@ -2703,85 +2566,49 @@
         >
 
         <div class="form-row">
-          <label>
-            Name *
-          </label>
-
-          <input
-            type="text"
-            name="name"
-            minlength="2"
-            required
-          >
+          <label for="contact-name">Name *</label>
+          <input type="text" id="contact-name" name="name" minlength="2" required>
         </div>
-
 
         <div class="form-row">
-          <label>
-            Email *
-          </label>
-
-          <input
-            type="email"
-            name="email"
-            required
-          >
+          <label for="contact-email">Email *</label>
+          <input type="email" id="contact-email" name="email" required>
         </div>
-
 
         <div class="form-row">
-          <label>
-            Company
-          </label>
-
-          <input
-            type="text"
-            name="company"
-          >
+          <label for="contact-company">Company</label>
+          <input type="text" id="contact-company" name="company">
         </div>
-
 
         <div class="form-row">
-          <label>
-            Country
-          </label>
-
-          <input
-            type="text"
-            name="country"
-          >
+          <label for="contact-country">Country</label>
+          <input type="text" id="contact-country" name="country">
         </div>
-
 
         <div class="form-row">
-          <label>
-            Interest
-          </label>
+          <label for="contact-interest">Interest</label>
 
-          <select name="interest">
-            <option>Research</option>
-            <option>Products</option>
-            <option>Distribution</option>
-            <option>Investment</option>
-            <option>Partnerships</option>
-            <option>Media</option>
-          </select>
+          <select id="contact-interest" name="interest"><option value="Research">Research</option>
+<option value="Products">Products</option>
+<option value="Technology Transfer">Technology Transfer</option>
+<option value="Production Partnership">Production Partnership</option>
+<option value="Investment">Investment</option>
+<option value="Partnerships">Partnerships</option>
+<option value="Experience Hub">Technology &amp; Hub</option>
+<option value="Media">Media</option>
+<option value="Other">Other</option></select>
         </div>
-
 
         <div class="form-row full">
-          <label>
-            Message *
-          </label>
+          <label for="contact-message">Message *</label>
 
           <textarea
-            name="message"
+            id="contact-message" name="message"
             rows="5"
             minlength="10"
             required
           ></textarea>
         </div>
-
 
         <div class="form-row full">
           <label class="checkbox-label">
@@ -2796,19 +2623,11 @@
           </label>
         </div>
 
-
-        <button
-          class="btn"
-          type="submit"
-        >
+        <button class="btn" type="submit">
           Send inquiry
         </button>
 
-
-        <div
-          id="form-success"
-          style="display:none;"
-        >
+        <div id="form-success" style="display:none;">
           Thank you for contacting Exotic Dairy.
           We will get back to you shortly.
         </div>
@@ -2819,5 +2638,7 @@
 
   <script src="script.js"></script>
 
+<script src="corporate.js"></script>
+<script src="navigation.js"></script>
 </body>
 </html>

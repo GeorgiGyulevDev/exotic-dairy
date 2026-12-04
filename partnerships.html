@@ -13,7 +13,7 @@
 
   <meta property="og:title" content="Exotic Dairy — Partnerships" />
   <meta property="og:description" content="Partnerships That Build the Future." />
-  <meta property="og:image" content="https://exoticdairy.com/assets/images/share.png" />
+  
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://exoticdairy.com/partnerships.html" />
   <meta property="og:site_name" content="Exotic Dairy" />
@@ -21,7 +21,7 @@
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Exotic Dairy — Partnerships" />
   <meta name="twitter:description" content="Partnerships That Build the Future." />
-  <meta name="twitter:image" content="https://exoticdairy.com/assets/images/share.png" />
+  
 
   <link rel="icon" type="image/png" href="favicon.png">
   <link rel="stylesheet" href="styles.css" />
@@ -39,7 +39,7 @@
           rgba(6, 16, 31, .48) 66%,
           rgba(6, 16, 31, .10) 100%
         ),
-        url("assets/images/partnership.png") center / cover no-repeat;
+        url("assets/images/partnership.webp") center / cover no-repeat;
       background-color: var(--navy);
     }
 
@@ -469,7 +469,7 @@
           rgba(6, 16, 31, .88) 45%,
           rgba(6, 16, 31, .62) 100%
         ),
-        url("assets/images/ecosystem-footer.png") center / cover no-repeat;
+        url("assets/images/ed-hub.webp") center / cover no-repeat;
       color: var(--white);
     }
 
@@ -519,7 +519,7 @@
             rgba(6, 16, 31, .70) 50%,
             rgba(6, 16, 31, .30) 100%
           ),
-          url("assets/images/partnership.png") center / cover no-repeat;
+          url("assets/images/partnership.webp") center / cover no-repeat;
       }
 
       .partnership-hero-content {
@@ -619,43 +619,44 @@
       }
     }
   </style>
+<link rel="stylesheet" href="corporate.css">
+<link rel="canonical" href="https://exoticdairy.com/partnerships.html">
+<link rel="stylesheet" href="navigation.css">
+  <!-- Camel-only preview artwork; a distinct URL refreshes older share images. -->
+  <meta property="og:image" content="https://exoticdairy.com/assets/images/share.png" />
+  <meta property="og:image:secure_url" content="https://exoticdairy.com/assets/images/share.png" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Exotic Dairy camel with milk, Camel Yogurt, Camel Labneh, Camel Brined Cheese and Camel Soft Cheese in a desert landscape" />
+  <meta name="twitter:image" content="https://exoticdairy.com/assets/images/share.png" />
+  <meta name="twitter:image:alt" content="Exotic Dairy camel with milk, Camel Yogurt, Camel Labneh, Camel Brined Cheese and Camel Soft Cheese in a desert landscape" />
+  <link rel="image_src" href="https://exoticdairy.com/assets/images/share.png" />
+  <link rel="stylesheet" href="responsive-media-v11.css" />
 </head>
 
 <body>
   <header class="site-header">
-    <a class="logo" href="index.html">
-      <img src="assets/images/logo.png" alt="Exotic Dairy logo" />
-      <span>EXOTIC<br>DAIRY</span>
-    </a>
-
-    <nav class="nav" id="nav" aria-label="Main navigation">
-      <a href="products.html">Products</a>
-      <a href="galumeya.html">Galumeya</a>
-      <a href="experience-hub.html">Experience Hub</a>
-      <a href="participate.html">Participate</a>
-      <a href="partnerships.html">Partnerships</a>
-      <a href="about.html">About Us</a>
-      <a href="faq.html">FAQ</a>
-    
-      <a
-        class="mobile-contact-btn modal-trigger"
-        href="#contactModal"
-        data-modal="contactModal"
-      >
-        Get in Touch
-      </a>
-    </nav>
-
-    <button class="menu-btn" id="menuBtn">☰</button>
-
-    <a
-      class="header-btn modal-trigger"
-      href="#"
-      data-modal="contactModal"
-    >
-      Get in touch
-    </a>
-  </header>
+  <a class="logo" href="index.html" aria-label="Exotic Dairy home"><img src="assets/images/logo.png" alt="Exotic Dairy logo" width="54" height="54"><span>EXOTIC<br>DAIRY</span></a>
+  <nav class="nav" id="nav" aria-label="Main navigation">
+    <div class="nav-products" data-product-navigation>
+      <div class="nav-products-trigger">
+        <a href="products.html" class="nav-products-link">Products</a>
+        <button class="nav-products-toggle" type="button" aria-label="Open product menu" aria-controls="product-submenu" aria-expanded="false"><svg viewBox="0 0 16 16" fill="none" aria-hidden="true" focusable="false"><path d="m4 6 4 4 4-4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+      </div>
+      <ul class="nav-products-menu" id="product-submenu" aria-label="Product pages" hidden>
+        <li><a href="products.html" class="nav-all-products">All products</a></li>
+        <li><a href="camel-yogurt.html">Camel Yogurt</a></li>
+        <li><a href="camel-labneh.html">Camel Labneh</a></li>
+        <li><a href="camel-brined-cheese.html">Camel Brined Cheese</a></li>
+        <li><a href="camel-soft-cheese.html">Camel Soft Cheese</a></li>
+      </ul>
+    </div><a href="experience-hub.html">Technology &amp; Hub</a><a href="partnerships.html" aria-current="page">Partnerships</a><a href="about.html">About Us</a><a href="faq.html">FAQ</a>
+    <a class="mobile-contact-btn modal-trigger" href="#contactModal" data-modal="contactModal">Get in Touch</a>
+  </nav>
+  <button class="menu-btn" id="menuBtn" type="button" aria-label="Open menu" aria-controls="nav" aria-expanded="false">☰</button>
+  <a class="header-btn modal-trigger" href="#contactModal" data-modal="contactModal">Get in touch</a>
+</header>
 
   <main id="top">
     <section class="partnership-hero">
@@ -669,7 +670,7 @@
       </div>
     </section>
 
-    <section class="founder-program">
+    <section class="founder-program" id="founder-program">
       <div class="partnership-section-head">
         <p class="eyebrow">Founder Partnership Program</p>
 
@@ -1105,98 +1106,16 @@
   </main>
 
   <footer class="footer" id="contact">
-    <div class="footer-top">
-  
-      <div class="footer-main">
-        <div class="footer-brand">
-          <img
-            src="assets/images/logo.png"
-            alt="Exotic Dairy logo"
-            loading="lazy"
-          >
-          <span>EXOTIC<br>DAIRY</span>
-        </div>
-  
-        <p>
-          Connecting nature, knowledge and discovery through
-          Galumeya products and the future Experience &amp; R&amp;D Hub.
-        </p>
-      </div>
-  
-      <div class="footer-col">
-        <h3>Explore</h3>
-  
-        <a href="products.html">Products</a>
-        <a href="experience-hub.html">Experience Hub</a>
-        <a href="about.html">About Us</a>
-      </div>
-  
-      <div class="footer-col">
-        <h3>Galumeya</h3>
-  
-        <a href="galumeya.html">Our Brand</a>
-        <a href="galumeya-book.html">1001 Discoveries</a>
-      </div>
-  
-      <div class="footer-col">
-        <h3>Get Involved</h3>
-  
-        <a href="participate.html">Participate</a>
-        <a href="partnerships.html">Partnerships</a>
-      </div>
-  
-      <div class="footer-col">
-        <h3>Resources</h3>
-  
-        <a href="faq.html">FAQ</a>
-        <a href="privacy.html">Privacy Policy</a>
-        <a href="terms.html">Terms of Use</a>
-        <a href="disclaimer.html">Disclaimer</a>
-      </div>
-  
-      <div class="footer-col">
-        <h3>Contact</h3>
-  
-        <p>Plovdiv, Bulgaria</p>
-  
-        <a href="mailto:office@exoticdairy.com">
-          office@exoticdairy.com
-        </a>
-  
-        <a href="mailto:partners@exoticdairy.com">
-          partners@exoticdairy.com
-        </a>
-  
-        <a href="tel:+359896733048">
-          +359 896 733 048
-        </a>
-  
-        <a
-          class="modal-trigger"
-          href="#contactModal"
-          data-modal="contactModal"
-        >
-          Get in Touch
-        </a>
-      </div>
-  
-    </div>
-  
-    <div class="footer-bottom">
-      <p>© 2026 Exotic Dairy. All Rights Reserved.</p>
-  
-      <p>
-        Website designed and developed by
-        <a
-          href="https://geodynamicsonline.com"
-          target="_blank"
-          rel="noopener"
-        >
-          Geo Dynamics Ltd.
-        </a>
-      </p>
-    </div>
-  </footer>
+  <div class="footer-top">
+    <div class="footer-main"><div class="footer-brand"><img src="assets/images/logo.png" alt="Exotic Dairy logo" width="54" height="54" loading="eager"><span>EXOTIC<br>DAIRY</span></div><p>Connecting camel milk science, processing know-how and partnerships for international growth.</p></div>
+    <div class="footer-col"><h3>Explore</h3><a href="products.html">Products</a><a href="experience-hub.html">Technology &amp; Hub</a><a href="about.html">About Us</a></div>
+    <div class="footer-col"><h3>Technologies</h3><a href="camel-yogurt.html">Camel Yogurt</a><a href="camel-labneh.html">Camel Labneh</a><a href="camel-brined-cheese.html">Brined Cheese</a><a href="camel-soft-cheese.html">Soft Cheese</a></div>
+    <div class="footer-col"><h3>Get Involved</h3><a href="partnerships.html">Partnerships</a><a href="partnerships.html#founder-program">Founder Programs</a><a class="modal-trigger" href="#contactModal" data-modal="contactModal" data-interest="Research">Research Collaboration</a></div>
+    <div class="footer-col"><h3>Resources</h3><a href="faq.html">FAQ</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Use</a><a href="disclaimer.html">Disclaimer</a></div>
+    <div class="footer-col"><h3>Contact</h3><p>Plovdiv, Bulgaria</p><a href="mailto:office@exoticdairy.com">office@exoticdairy.com</a><a href="mailto:partners@exoticdairy.com">partners@exoticdairy.com</a><a href="tel:+359896733048">+359 896 733 048</a><a class="modal-trigger" href="#contactModal" data-modal="contactModal">Get in Touch</a></div>
+  </div>
+  <div class="footer-bottom"><p>© 2026 Exotic Dairy. All Rights Reserved.</p><p>Website designed and developed by <a href="https://geodynamicsonline.com" target="_blank" rel="noopener">Geo Dynamics Ltd.</a></p></div>
+</footer>
 
   <div class="modal" id="contactModal">
     <div class="modal-backdrop modal-close"></div>
@@ -1211,8 +1130,8 @@
       </h2>
 
       <p class="modal-intro">
-        Connect with the Exotic Dairy team to discuss products, research,
-        partnerships and future opportunities.
+        Connect with the Exotic Dairy team to discuss the Experience Hub,
+        future participation opportunities, research and partnerships.
       </p>
 
       <form
@@ -1223,47 +1142,48 @@
         <input
           type="hidden"
           name="_subject"
-          value="New Exotic Dairy Partnership Inquiry"
+          value="New Exotic Dairy Inquiry"
         >
 
         <div class="form-row">
-          <label>Name *</label>
-          <input type="text" name="name" minlength="2" required>
+          <label for="contact-name">Name *</label>
+          <input type="text" id="contact-name" name="name" minlength="2" required>
         </div>
 
         <div class="form-row">
-          <label>Email *</label>
-          <input type="email" name="email" required>
+          <label for="contact-email">Email *</label>
+          <input type="email" id="contact-email" name="email" required>
         </div>
 
         <div class="form-row">
-          <label>Company</label>
-          <input type="text" name="company">
+          <label for="contact-company">Company</label>
+          <input type="text" id="contact-company" name="company">
         </div>
 
         <div class="form-row">
-          <label>Country</label>
-          <input type="text" name="country">
+          <label for="contact-country">Country</label>
+          <input type="text" id="contact-country" name="country">
         </div>
 
         <div class="form-row">
-          <label>Interest</label>
+          <label for="contact-interest">Interest</label>
 
-          <select name="interest">
-            <option>Research</option>
-            <option>Products</option>
-            <option>Distribution</option>
-            <option>Investment</option>
-            <option>Partnerships</option>
-            <option>Media</option>
-          </select>
+          <select id="contact-interest" name="interest"><option value="Research">Research</option>
+<option value="Products">Products</option>
+<option value="Technology Transfer">Technology Transfer</option>
+<option value="Production Partnership">Production Partnership</option>
+<option value="Investment">Investment</option>
+<option value="Partnerships">Partnerships</option>
+<option value="Experience Hub">Technology &amp; Hub</option>
+<option value="Media">Media</option>
+<option value="Other">Other</option></select>
         </div>
 
         <div class="form-row full">
-          <label>Message *</label>
+          <label for="contact-message">Message *</label>
 
           <textarea
-            name="message"
+            id="contact-message" name="message"
             rows="5"
             minlength="10"
             required
@@ -1296,6 +1216,60 @@
   </div>
 
   <script>
+  (() => {
+    const contactModal = document.getElementById("contactModal");
+    if (!contactModal) return;
+
+    const interestSelect = contactModal.querySelector('select[name="interest"]');
+    const messageField = contactModal.querySelector('textarea[name="message"]');
+    const subjectField = contactModal.querySelector('input[name="_subject"]');
+    const automaticPrefills = new Map();
+    const userEditedFields = new Set();
+
+    [interestSelect, messageField, subjectField].filter(Boolean).forEach(field => {
+      const preserveUserInput = () => {
+        userEditedFields.add(field);
+        automaticPrefills.delete(field);
+      };
+      field.addEventListener("input", preserveUserInput);
+      field.addEventListener("change", preserveUserInput);
+    });
+
+    function prefillFounderField(field, value) {
+      if (!field || userEditedFields.has(field)) return;
+
+      const previous = automaticPrefills.get(field);
+      if (previous && field.value !== previous.value) {
+        automaticPrefills.delete(field);
+        userEditedFields.add(field);
+        return;
+      }
+      // Preserve an existing draft, including one restored by the browser.
+      if (!previous && field === messageField && field.value.trim()) return;
+
+      automaticPrefills.set(field, {
+        originalValue: previous ? previous.originalValue :
+          field === subjectField ? "New Exotic Dairy Inquiry" : field.value,
+        value
+      });
+      field.value = value;
+    }
+
+    function restoreUntouchedFounderPrefills() {
+      automaticPrefills.forEach((prefill, field) => {
+        if (!userEditedFields.has(field) && field.value === prefill.value) {
+          field.value = prefill.originalValue;
+        }
+      });
+      automaticPrefills.clear();
+    }
+
+    // Clear only untouched package values before applying a general CTA's interest.
+    document.querySelectorAll('[data-modal="contactModal"]').forEach(trigger => {
+      if (trigger.classList.contains("founder-package-trigger")) return;
+      trigger.addEventListener("click", restoreUntouchedFounderPrefills);
+    });
+
     document.querySelectorAll("[data-interest]").forEach(trigger => {
       trigger.addEventListener("click", () => {
         const modal = document.getElementById(trigger.dataset.modal);
@@ -1313,30 +1287,22 @@
 
         if (!modal) return;
 
-        const interestSelect = modal.querySelector('select[name="interest"]');
-        const messageField = modal.querySelector('textarea[name="message"]');
-        const subjectField = modal.querySelector('input[name="_subject"]');
-
         const packageName = trigger.dataset.package;
         const packagePrice = trigger.dataset.price;
 
-        if (interestSelect) {
-          interestSelect.value = "Partnerships";
-        }
-
-        if (subjectField) {
-          subjectField.value = `Founder Partnership Inquiry — ${packageName}`;
-        }
-
-        if (messageField) {
-          messageField.value =
-            `I am interested in the ${packageName} (${packagePrice}). ` +
-            `Please contact me with more information about the partnership program and next steps.`;
-        }
+        prefillFounderField(interestSelect, "Partnerships");
+        prefillFounderField(subjectField, `Founder Partnership Inquiry — ${packageName}`);
+        prefillFounderField(messageField,
+          `I am interested in the ${packageName} (${packagePrice}). ` +
+          `Please contact me with more information about the partnership program and next steps.`
+        );
       });
     });
+  })();
   </script>
 
   <script src="script.js"></script>
+<script src="corporate.js"></script>
+<script src="navigation.js"></script>
 </body>
 </html>

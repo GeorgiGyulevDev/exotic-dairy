@@ -1,31 +1,4 @@
-// =========================
-// MOBILE MENU
-// =========================
-
-const menuBtn = document.getElementById("menuBtn");
-const nav = document.getElementById("nav");
-
-if (menuBtn && nav) {
-  menuBtn.setAttribute("aria-label", "Open menu");
-  menuBtn.setAttribute("aria-expanded", "false");
-
-  menuBtn.addEventListener("click", () => {
-    const isOpen = nav.classList.toggle("is-open");
-
-    menuBtn.classList.toggle("is-open", isOpen);
-    menuBtn.setAttribute("aria-expanded", isOpen ? "true" : "false");
-    menuBtn.setAttribute("aria-label", isOpen ? "Close menu" : "Open menu");
-  });
-
-  nav.querySelectorAll("a").forEach(link => {
-    link.addEventListener("click", () => {
-      nav.classList.remove("is-open");
-      menuBtn.classList.remove("is-open");
-      menuBtn.setAttribute("aria-expanded", "false");
-      menuBtn.setAttribute("aria-label", "Open menu");
-    });
-  });
-}
+// Main navigation is handled by navigation.js.
 
 // =========================
 // HEADER SCROLL EFFECT
@@ -116,13 +89,15 @@ counters.forEach(counter => {
 
 document.querySelectorAll('a[href^="#"]').forEach(anchor => {
   anchor.addEventListener("click", function (e) {
+    if (this.classList.contains("modal-trigger")) return;
+
     const targetId = this.getAttribute("href");
 
     if (targetId === "#") return;
 
     const target = document.querySelector(targetId);
 
-    if (!target) return;
+    if (!target || target.classList.contains("modal")) return;
 
     e.preventDefault();
 
@@ -565,60 +540,4 @@ document.addEventListener("keydown", e => {
   revealItems.forEach(item => {
     observer.observe(item);
   });
-})();
-
-// Highlight the current page in the navigation of inner pages.
-(() => {
-  function highlightCurrentPage() {
-    const nav = document.querySelector(".site-header .nav");
-    if (!nav) return;
-
-    const currentPage =
-      window.location.pathname.split("/").pop() || "index.html";
-
-    // The homepage uses its existing section-based navigation.
-    if (currentPage === "index.html") return;
-
-    // The book belongs to the Galumeya section.
-    const activePage =
-      currentPage === "galumeya-book.html"
-        ? "galumeya.html"
-        : currentPage;
-
-    nav.querySelectorAll("a[href]").forEach(link => {
-      const href = link.getAttribute("href");
-
-      if (
-        !href ||
-        href.startsWith("#") ||
-        link.classList.contains("modal-trigger")
-      ) {
-        return;
-      }
-
-      const url = new URL(href, window.location.href);
-      if (url.origin !== window.location.origin) return;
-
-      const linkedPage = url.pathname.split("/").pop();
-      const isActive = linkedPage === activePage;
-
-      link.classList.toggle("active", isActive);
-      link.classList.toggle("is-active", isActive);
-
-      if (isActive) {
-        link.setAttribute(
-          "aria-current",
-          linkedPage === currentPage ? "page" : "true"
-        );
-      } else {
-        link.removeAttribute("aria-current");
-      }
-    });
-  }
-
-  if (document.readyState === "loading") {
-    document.addEventListener("DOMContentLoaded", highlightCurrentPage);
-  } else {
-    highlightCurrentPage();
-  }
 })();

@@ -404,7 +404,7 @@ a {
   padding: 76px 7vw;
   background:
     linear-gradient(90deg, rgba(6, 16, 31, 0.68), rgba(6, 16, 31, 0.18)),
-    url("assets/images/beyond-dairy.png") center/cover;
+    url("assets/images/beyond-dairy.webp") center/cover;
   color: var(--white);
 }
 
